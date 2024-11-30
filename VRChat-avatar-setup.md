@@ -9,6 +9,9 @@ This repository contains an [example avatar package](https://github.com/sync1211
 
 ## Setting up OWOSuit colliders (OWOVRC)
 
+[OWOVRC avatar.webm](https://github.com/user-attachments/assets/a4741cda-6fa0-4407-882c-816d2fe864e7)
+
+
 1. Import the OWOSkin Prefab
 2. Drag the Prefab onto your avatar
 3. Move the colliders to match your avatar (You do **not** need to move the colliders into your avatar's hierarchy. Just align them in your scene!)
