@@ -5,9 +5,15 @@ This repository contains an [example avatar package](https://github.com/sync1211
 ## Setup Requirements
 * [OWOVRC](https://github.com/sync1211/owoskin-vrc)
 * [VRCFury](https://vrcfury.com/)
-* OWO Skin Avatar prefab (Either from [OWOVRC](https://github.com/sync1211/owoskin-vrc/blob/master/Unity/OWOSkin%20Prefab.unitypackage) or [Shadorki](https://github.com/shadorki/vrc-owo-suit))
+* OWO Skin Avatar prefab (Either from [OWOVRC](https://github.com/sync1211/owoskin-vrc/blob/master/Unity/OWOSkin%20Prefab.unitypackage) or [Shadoki](https://github.com/shadorki/vrc-owo-suit))
 
-## Seting up custom sensations presets
+## Setting up OWOSuit colliders (OWOVRC)
+
+1. Import the OWOSkin Prefab
+2. Drag the Prefab onto your avatar
+3. Move the colliders to match your avatar (You do **not** need to move the colliders into your avatar's hierarchy. Just align them in your scene!)
+
+## Setting up custom sensation presets
 
 1. Download [OWO Sensations Creator](https://owo-game.gitbook.io/owo-api/tools/sensations-creator)
 2. Create your sensation and export it as a .owo file
