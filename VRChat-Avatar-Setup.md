@@ -9,6 +9,8 @@ This repository contains an [example avatar package](https://github.com/sync1211
 
 ## Setting up OWOSuit colliders (OWOVRC)
 
+>***NOTE:*** If your avatar is already set up for Shadoki, you're already good to go!
+
 [OWOVRC avatar.webm](https://github.com/user-attachments/assets/a4741cda-6fa0-4407-882c-816d2fe864e7)
 
 
