@@ -33,14 +33,23 @@ There are 4 example sensations included in this package.
 
 ### Triggering presets
 To call a preset, create a boolean parameter named `OWO/SensationsTrigger/<YOUR PRESET NAME>` and set it to true via a menu or [VRC Parameter Driver](https://creators.vrchat.com/avatars/state-behaviors/#avatar-parameter-driver).
+
+![grafik](https://github.com/user-attachments/assets/c319b7e2-8e71-45ad-874f-b1a19fd74160)
+
+>***NOTE:*** Make sure to reset the value of your sensation parameter after leaving the animation state as VRChat will only send OSC messages on value changes.
+
 To control the intensity of the sensation preset, create a float parameter instead and set its value to the desired intensity. (1 = 100%)
+
+![grafik](https://github.com/user-attachments/assets/a08cdb58-ecfa-4ab8-8bb9-d137ae9c6007)
+
 
 ### Triggering presets on specific muscles
 To apply a preset to a specific set of muscles, append the muscles/muscle group to the name of the preset.
 For example: `OWO/SensationsTrigger/<YOUR PRESET NAME>/arm_r` will apply the senstion to the right arm only.
 
-Please note that the sensation needs to be exported with "Export with muscles" set to OFF to be able to control what muscles it runs on!
-As a result, if no muscle is specified (i.e. if it's triggered via `OWO/SensationsTrigger/<YOUR PRESET NAME>`) the sensation will run on all muscles!
+>**NOTE:** The sensation needs to be exported with "Export with muscles" set to OFF to be able to control what muscles it runs on!  
+>If no muscle is specified (i.e. if it's triggered via `OWO/SensationsTrigger/<YOUR PRESET NAME>`) the sensation will play without any muscles!  
+>To play a sensation on all muscles, use the `all` muscle group: `OWO/SensationsTrigger/<YOUR PRESET NAME>/all`
 
 The following muscles and groups are supported (case-sensitive):
 
