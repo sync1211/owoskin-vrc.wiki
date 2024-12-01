@@ -20,6 +20,8 @@ This repository contains an [example avatar package](https://github.com/sync1211
 
 ## Setting up custom sensation presets
 
+https://github.com/user-attachments/assets/8701861f-df7e-43b1-b5ca-bcf3e1ad8f29
+
 1. Download [OWO Sensations Creator](https://owo-game.gitbook.io/owo-api/tools/sensations-creator)
 2. Create your sensation and export it as a .owo file
 3. Import it into OWOVRC by switching to "Presets" and clicking "Configure"
