@@ -15,8 +15,8 @@ This repository contains an [example avatar package](https://github.com/sync1211
 
 
 1. Import the OWOSkin Prefab
-2. Drag the Prefab onto your avatar
-3. Move the colliders to match your avatar (You do **not** need to move the colliders into your avatar's hierarchy. Just align them in your scene!)
+2. Drag the `OWO Skin` Prefab onto your avatar
+3. Align the colliders with your avatar (You do **not** need to move the colliders into your avatar's hierarchy. Just align them in your scene!)
 
 ## Setting up custom sensation presets
 
