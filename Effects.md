@@ -26,7 +26,7 @@ This effect works with any avatar without additional setup.
 
 ## OWI / WorldIntegrator
 
-The OWI effect works as a client for [OWO World Integrator](https://github.com/RevoForge/Vrchat-OWO-Integration) by RevoForge & SonoVR.  
+The OWI effect works as a client for the [OWO World Integrator](https://github.com/RevoForge/Vrchat-OWO-Integration) by RevoForge & SonoVR.  
 
 This effect requires a world to use OWO World Integrator. Documentation for setting up World Integrator for world creators can be found in the [OWO World Integrator Repository](https://github.com/RevoForge/Vrchat-OWO-Integration/blob/main/Assets/O.W.I/Documents/VRC%20OWO%20System%20World%20integration%20-%20Advanced.pdf).  
 
