@@ -36,7 +36,7 @@ Additionally, debug logging has to be enabled in the VRChat client, as OWI uses 
 
 //TODO: Explain settings
 
-# Presets
+## Presets
 
 The Presets effect enables avatar creators to trigger custom sensations via OSC.
 
