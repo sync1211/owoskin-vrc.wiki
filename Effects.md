@@ -72,3 +72,7 @@ To find the correct decibel values for your use case, you can use the build-in a
 The audio device can be changed via the "Select Device" button.
 
 >**NOTE:** The audio source is processed as stereo. Mono audio devices may result in inaccurate results!
+
+Additionally, the affected muscles and their maximum intensity for each channel can be adjusted via the "Configure" button.
+
+![grafik](https://github.com/user-attachments/assets/c270daff-27e0-4139-99e3-37f863ae7c7e)
