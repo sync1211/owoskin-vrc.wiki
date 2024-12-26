@@ -46,3 +46,29 @@ Please refer to the [VRChat Avatar Setup Tutorial](https://github.com/sync1211/o
 
 
 //TODO: Explain settings
+
+## Audio
+
+The Audio effect reacts to the system audio to play sensations in real time.
+
+This program currently supports Sub-Bass, Bass and Treble as input channels.
+
+As the sensations of each audio input channel cannot be played at the same time, they are ranked by priority.
+As a result, the program will always play the sensation of the channel with the highest priority.
+However, only channels with meet their minimum threshold (Min DB) are considered in this check.
+For example:
+* If Bass has a higher priority than Sub-Bass, the sensation of the Bass channel will be played
+* However, if the Min DB threshold of Bass is not met, the sensation of Sub-Bass will be played instead.
+
+![grafik](https://github.com/user-attachments/assets/e9dbc650-ddf3-4ee6-b3bd-49f7a7d6f28b)
+
+Each sensation is scaled using the minimum (Min DB) and maximum (Max DB) thresholds.
+A lower Max DB threshold results in a faster increase in intensity.
+
+To find the correct decibel values for your application, you can use the build-in audio monitor.
+
+![grafik](https://github.com/user-attachments/assets/cd961b34-812b-4516-8173-2b2cf97a4ccd)
+
+The audio device can be changed via the "Select Device" button.
+
+>**NOTE:** The audio source is processed as stereo. Mono audio devices may result in inaccurate results!
