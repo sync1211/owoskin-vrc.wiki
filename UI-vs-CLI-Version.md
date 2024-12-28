@@ -6,7 +6,7 @@ This project contains two executables: `OWOVRC.UI` and `OWOVRC.CLI`.
 
 It provides a comprehensive UI to adjust effect settings on the fly.
 
-![UI](https://github.com/user-attachments/assets/51a6c371-5e9d-4ac2-8681-44c001919693)
+![UI](https://github.com/user-attachments/assets/f3c17a69-3cbc-4930-96ff-2ae2cce6d5f4)
 
 ### CLI version
 
