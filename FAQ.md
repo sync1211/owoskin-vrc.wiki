@@ -24,3 +24,9 @@ Only applications running as administrator can receive data on ports below 1024.
 This restriction is hard-coded and cannot be bypassed by running the program as administrator.
 
 See [Why is it discouraged to run the program as administrator?](https://github.com/sync1211/owoskin-vrc/wiki/FAQ#why-does-this-program-display-a-waning-when-running-as-administrator).
+
+## Can I run this program alongside other OWO integrations?
+
+By default, the My OWO App only supports one connection at a time.
+
+However, it is possible to bypass this limit by [using OWO Visualizer as middleware].
