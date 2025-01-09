@@ -10,4 +10,17 @@ These files are used to store the programs settings and preferences.
 
 While it is possible to modify them by hand, it is recommended to use the user-interface for configuration instead.
 
-## Is this program a replacement dor
+## Why does this program display a waning when running as administrator?
+
+While I take great efforts to make this program as secure as possible, VRChat -like any popular online game- has a lot of trolls and bad actors.
+
+
+To minimize the impact of a potential exploit (like Java's [Log4Shell vulnerability](https://en.m.wikipedia.org/wiki/Log4Shell)), it is recommended to avoid running the program as administrator.
+
+## Why can't I choose an OSC a port below 1024?
+
+Only applications running as administrator can receive data on ports below 1024.
+
+This restriction is hard-coded and cannot be bypassed by running the program as administrator.
+
+See [Why is it discouraged to run the program as administrator?].
