@@ -23,4 +23,4 @@ Only applications running as administrator can receive data on ports below 1024.
 
 This restriction is hard-coded and cannot be bypassed by running the program as administrator.
 
-See [Why is it discouraged to run the program as administrator?].
+See [Why is it discouraged to run the program as administrator?](https://github.com/sync1211/owoskin-vrc/wiki/FAQ#why-does-this-program-display-a-waning-when-running-as-administrator).
