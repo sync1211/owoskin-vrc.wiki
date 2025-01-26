@@ -2,6 +2,7 @@
 
 ## Known issues
 * The program will show a warning about running as administrator on startup.
+* Audio effects may not work on all distros.
 * UI layout, font and font sizes may be set incorrectly
 
 ![grafik](https://github.com/user-attachments/assets/45ea628f-cf71-43e8-9185-e0c832810909)
