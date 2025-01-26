@@ -8,7 +8,7 @@
 
 ## Running via Wine
 
->**NOTE:** You will need at least **Wine 9.18** to run OWOVRC! If your distro does not provide this version, try using [Bottles](https://github.com/sync1211/owoskin-vrc/wiki/Running-on-Linux#Running via Bottles).
+>**NOTE:** You will need at least **Wine 9.18** to run OWOVRC! If your distro does not provide this version, try using [Bottles](https://github.com/sync1211/owoskin-vrc/wiki/Running-on-Linux#running-via-bottles).
 
 
 * Install Wine and Wine-Mono via your preferred method. 
