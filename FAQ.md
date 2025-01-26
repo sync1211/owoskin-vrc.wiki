@@ -30,3 +30,9 @@ See [Why is it discouraged to run the program as administrator?](https://github.
 By default, the My OWO App only supports one connection at a time.
 
 However, it is possible to bypass this limit by [using OWO Visualizer as middleware](https://github.com/sync1211/owoskin-vrc/wiki/Running-alongside-other-OWO-integrations)
+
+## Does this program support Linux?
+
+Linux is not officially supported, however it's been tested to work on Wine 9.18 or later.
+
+See [Running on Linux](https://github.com/sync1211/owoskin-vrc/wiki/Running-on-Linux) for more details.
