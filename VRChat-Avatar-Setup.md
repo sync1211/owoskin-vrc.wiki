@@ -47,9 +47,8 @@ To control the intensity of the sensation preset, create a float parameter inste
 To apply a preset to a specific set of muscles, append the muscles/muscle group to the name of the preset.
 For example: `OWO/SensationsTrigger/<YOUR PRESET NAME>/arm_r` will apply the senstion to the right arm only.
 
->**NOTE:** The sensation needs to be exported with "Export with muscles" set to OFF to be able to control what muscles it runs on!  
->If no muscle is specified (i.e. if it's triggered via `OWO/SensationsTrigger/<YOUR PRESET NAME>`) the sensation will play without any muscles!  
->To play a sensation on all muscles, use the `all` muscle group: `OWO/SensationsTrigger/<YOUR PRESET NAME>/all`
+>**NOTE:** The sensation needs to be exported with "Export with muscles" and "Bake" set to OFF to be able to control what muscles it runs on!
+>If no muscle is specified (i.e. if it's triggered via `OWO/SensationsTrigger/<YOUR PRESET NAME>`) the sensation will play on all muscles!  
 
 The following muscles and groups are supported (case-sensitive):
 
