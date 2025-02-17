@@ -34,7 +34,22 @@ Additionally, debug logging has to be enabled in the VRChat client, as OWI uses 
 
 ![VRChat 'Debug' settings page with the 'Logging' setting enabled](https://github.com/user-attachments/assets/dc6a31eb-4feb-4f10-9413-6d401e34b6fa)
 
-//TODO: Explain settings
+### Settings
+
+#### Log scan interval
+The number of milliseconds to wait between checking the VRChat debug log for new sensations.
+
+#### Intensity
+The global intensity value for this effect.
+
+#### Per-Sensation intensity
+This dialog allows for configuration of the intensity of every sensation received from Worlds.
+
+If a new sensation is received, it will automatically be added to the list.
+
+The configured intensity of each sensation is based on the configured Intensity setting for this effect.
+![Dialog for configuring the intensity of each known sensation](https://github.com/user-attachments/assets/7a52f4a8-3a4a-4683-b8cf-8103805bba46)
+
 
 ## Presets
 
