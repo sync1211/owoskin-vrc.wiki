@@ -85,7 +85,7 @@ The Presets effect enables avatar creators to trigger custom sensations via OSC.
 
 Please refer to the [VRChat Avatar Setup Tutorial](https://github.com/sync1211/owoskin-vrc/wiki/VRChat-Avatar-Setup#setting-up-avatar-parameters-for-presets) for instructions on setting up and triggering custom sensations.
 
-![Screenshot of the presets configuration window](https://github.com/user-attachments/assets/c9d4aefe-0d52-4951-98b9-b2b48e14f898)
+![Screenshot of the presets configuration window](https://github.com/user-attachments/assets/8884ae4a-9617-47b8-bbb4-f52661ad7d09)
 
 ### Preset options
 
@@ -105,6 +105,13 @@ The intensity scale of the sensations launched by the preset.
 #### Loop
 Whether to loop the preset until a stop signal is received.   
 To stop a looping preset, send an OSC message with a value of `0` or `false`.
+
+#### Interrupt
+Configures the stop behavior of presets.   
+If this option is enabled, sensations of a preset will be interrupted as soon as a stop signal is received instead of waiting for the sensation to finish.
+
+
+When disabled, looping sensations will be stopped by the end of the loop.
 
 ## Audio
 
