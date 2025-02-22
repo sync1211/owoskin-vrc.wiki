@@ -87,8 +87,24 @@ Please refer to the [VRChat Avatar Setup Tutorial](https://github.com/sync1211/o
 
 ![Screenshot of the presets configuration window](https://github.com/user-attachments/assets/c9d4aefe-0d52-4951-98b9-b2b48e14f898)
 
+### Preset options
 
-//TODO: Explain settings
+#### Name
+The name used to trigger the preset.
+Format: //TODO: Add OSC path format
+
+#### Priority
+
+The priority for the sensations launched by the preset.
+
+#### Intensity
+
+The intensity scale of the sensations launched by the preset.   
+(Allows amplification up to 200%)
+
+#### Loop
+Whether to loop the preset until a stop signal is received.   
+To stop a looping preset, send an OSC message with a value of `0` or `false`.
 
 ## Audio
 
