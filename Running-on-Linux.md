@@ -1,4 +1,4 @@
-⚠️ Running on Linux is **not officially supported**, any bugs need to be reproducible on Windows 10 22H2 or later.
+⚠️ Running on Linux is **not officially supported**, any bugs reported need to be reproducible on Windows 10 22H2 or later.
 
 ## Known issues
 * The program will show a warning about running as administrator on startup.
