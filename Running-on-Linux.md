@@ -1,7 +1,7 @@
 ⚠️ Running on Linux is **not officially supported**, any bugs reported need to be reproducible on Windows 10 22H2 or later.
 
 ## Known issues
-* The program will show a warning about running as administrator on startup.
+* The program may show a warning about running as administrator on startup.
 * Audio effects may not work on all distros.
 * UI layout, font and font sizes may be set incorrectly
 
