@@ -36,3 +36,13 @@ However, it is possible to bypass this limit by [using OWO Visualizer as middlew
 Linux is not officially supported, however it's been tested to work on Wine 9.18 or later.
 
 See [Running on Linux](https://github.com/sync1211/owoskin-vrc/wiki/Running-on-Linux) for more details.
+
+## Is it possible to package sensation presets for sharing?
+
+Yes! Simply include the `oscPresets.json` from the application's directory which can be imported via the presets dialog.   
+For more information see: [Importing existing sensation presets](https://github.com/sync1211/owoskin-vrc/wiki/VRChat-Avatar-Setup#importing-existing-sensation-presets)
+
+## Why does the Velocity effect not work when in a vehicle?
+
+Most vehicle implementations do not set the player's velocity values that the effect relies on.   
+World creators are welcome to update the values themselves or use [OWO WorldIntegrator](https://github.com/RevoForge/Vrchat-OWO-Integration) instead.
