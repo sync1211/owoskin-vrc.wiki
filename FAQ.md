@@ -46,3 +46,8 @@ For more information see: [Importing existing sensation presets](https://github.
 
 Most vehicle implementations do not set the player's velocity values that the effect relies on.   
 World creators are welcome to update the values themselves or use [OWO WorldIntegrator](https://github.com/RevoForge/Vrchat-OWO-Integration) instead.
+
+## Why does the program show a warning about a missing file on first startup?
+
+The warning "Failed to load X effect settings: file does not exist" appears on first startup as the settings files have not yet been created.   
+This warning can safely be ignored.
