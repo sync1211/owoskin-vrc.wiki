@@ -87,6 +87,9 @@ Please refer to the [VRChat Avatar Setup Tutorial](https://github.com/sync1211/o
 
 ![Screenshot of the presets configuration window](https://github.com/user-attachments/assets/8884ae4a-9617-47b8-bbb4-f52661ad7d09)
 
+### Importing presets
+Presets can be imported from files created by the [OWO Sensations Creator](https://owo-game.gitbook.io/owo-api/tools/sensations-creator) or from a OWOVRC presets configuration file (`oscPresets.json` within the application directory)
+
 ### Preset options
 
 #### Name
