@@ -44,13 +44,13 @@ There are 4 example sensations included in this package.
 ### Triggering presets
 To call a preset, create a boolean parameter named `OWO/SensationsTrigger/<YOUR PRESET NAME>` and set it to true via a menu or [VRC Parameter Driver](https://creators.vrchat.com/avatars/state-behaviors/#avatar-parameter-driver).
 
-![grafik](https://github.com/user-attachments/assets/c319b7e2-8e71-45ad-874f-b1a19fd74160)
+![VRC Avatar Parameter driver configuration with a boolean parameter](https://github.com/user-attachments/assets/c319b7e2-8e71-45ad-874f-b1a19fd74160)
 
->***NOTE:*** Make sure to reset the value of your sensation parameter after leaving the animation state as VRChat will only send OSC messages on value changes.
+>***NOTE:*** Presets will only be triggered if the OSC value changes. Make sure to reset the values to `false` or `0` after triggering presets! (See [Interrupt parameter](https://github.com/sync1211/owoskin-vrc/wiki/Effects#interrupt) for stop behavior)
 
 To control the intensity of the sensation preset, create a float parameter instead and set its value to the desired intensity. (1 = 100%)
 
-![grafik](https://github.com/user-attachments/assets/a08cdb58-ecfa-4ab8-8bb9-d137ae9c6007)
+![VRC Avatar Parameter driver configuration with a float parameter](https://github.com/user-attachments/assets/a08cdb58-ecfa-4ab8-8bb9-d137ae9c6007)
 
 
 ### Triggering presets on specific muscles
