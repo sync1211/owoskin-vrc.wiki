@@ -6,8 +6,12 @@ Example:
 .\OWOVRC.UI.exe --start
 ```
 
-## Available options
+## Basic options
 
 * `--start`: Starts connecting to OWO immediately after the app is launched. (This option is ignored by `OWOVRC.CLI`)
-* *Advanced* `--affinity=<affinity>`: Sets the [thread affinity](https://en.wikipedia.org/wiki/Processor_affinity) for the application. (Used for CPU pinning, consult the [VRChat documentation](https://docs.vrchat.com/docs/launch-options#amd-inter-ccx-latency-and-core-affinity) for more information.)
-* *Advanced* `--process-priority=<priority>`: Sets the process priority of the application (2=Highest, -2=Lowest)
+* `--vrc-affinity=<affinity>`: Takes a [VRChat affinity setting](https://docs.vrchat.com/docs/launch-options#amd-inter-ccx-latency-and-core-affinity) as argument to avoid running on the same threads as VRChat.   
+(Only use this option if you are also using the `--affinity` parameter for VRChat itself! The value of this should be identical to the value provided to VRChat.)
+
+## Advanced options
+* `--affinity=<affinity>`: Sets the [thread affinity](https://en.wikipedia.org/wiki/Processor_affinity) for the application. (Used for CPU pinning, consult the [VRChat documentation](https://docs.vrchat.com/docs/launch-options#amd-inter-ccx-latency-and-core-affinity) for more information.)
+* `--process-priority=<priority>`: Sets the process priority of the application (2=Highest, -2=Lowest)
