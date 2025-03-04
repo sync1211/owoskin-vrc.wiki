@@ -85,7 +85,8 @@ The Presets effect enables avatar creators to trigger custom sensations via OSC.
 
 Please refer to the [VRChat Avatar Setup Tutorial](https://github.com/sync1211/owoskin-vrc/wiki/VRChat-Avatar-Setup#setting-up-avatar-parameters-for-presets) for instructions on setting up and triggering custom sensations.
 
-![Screenshot of the presets configuration window](https://github.com/user-attachments/assets/8884ae4a-9617-47b8-bbb4-f52661ad7d09)
+![Screenshot of the presets configuration window](https://github.com/user-attachments/assets/9e903161-b6eb-40ee-a1e2-470b56b711f4)
+
 
 ### Importing presets
 Presets can be imported from files created by the [OWO Sensations Creator](https://owo-game.gitbook.io/owo-api/tools/sensations-creator) or from a OWOVRC presets configuration file (`oscPresets.json` within the application directory)
