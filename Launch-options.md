@@ -3,7 +3,7 @@ These range from automation to advanced configuration options.
 
 Example:
 ```cmd
-.\OWOVRC.UI.exe --start
+.\OWOVRC.UI.exe --start --log-level=Debug
 ```
 
 ## Basic options
