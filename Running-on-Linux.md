@@ -1,7 +1,6 @@
 ⚠️ Support for Linux is provided on a **best-effort basis** and may introduce bugs that cannot be reproduced on Windows!
 
 ## Known issues
-* The program may show a warning about running as administrator on startup.
 * Audio effects may not work on all distros.
 * UI layout, font and font sizes may be set incorrectly
 
