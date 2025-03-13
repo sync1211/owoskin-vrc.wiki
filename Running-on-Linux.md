@@ -1,4 +1,4 @@
-⚠️ Running on Linux is **not officially supported**, any bugs reported need to be reproducible on Windows 10 22H2 or later!
+⚠️ Support for Linux is provided on a best-effort basis as Wine may introduce bugs which cannot be reproduced on Windows!
 
 ## Known issues
 * The program may show a warning about running as administrator on startup.
@@ -18,8 +18,6 @@
 * Run OWOVRC via Wine
 
 ## Running via [Bottles](https://usebottles.com/)
-* Create a new bottle using any of the following Runners
-    * kron4ek (9.18 or later)
-    * caffe (9.2 or later)
+* Create a new bottle using any runner with a **version of 9.18 or higher**.
 * Install .NET via the same method as in the Wine setup above (Use "Launch executable" to select the downloaded .NET installer)
 * Run OWOVRC
