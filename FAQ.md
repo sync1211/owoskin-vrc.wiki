@@ -1,4 +1,4 @@
-## What are the `.pdb` files included with the executables?
+## What are the `.pdb` files included in the download?
 
 PDB files contain additional data about a program to make debugging easier.
 
