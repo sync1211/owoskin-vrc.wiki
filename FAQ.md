@@ -33,7 +33,9 @@ However, it is possible to bypass this limit by [using OWO Visualizer as middlew
 
 ## Does this program support Linux?
 
-Linux is not officially supported, however it's been tested to work on Wine 9.18 or later.
+Unfortunately, OWOVRC is currently compiled exclusively for Windows.
+
+However, OWOVRC has been tested to work on Wine 9.18 or later.
 
 See [Running on Linux](https://github.com/sync1211/owoskin-vrc/wiki/Running-on-Linux) for more details.
 
