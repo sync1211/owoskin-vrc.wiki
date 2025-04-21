@@ -93,8 +93,9 @@ Presets can be imported from files created by the [OWO Sensations Creator](https
 
 ### Preset options
 
-#### Path
-The path used to trigger the preset.
+#### Name
+The name used to trigger the preset.
+Format: //TODO: Add OSC path format
 
 #### Priority
 
