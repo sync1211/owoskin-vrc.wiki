@@ -81,3 +81,9 @@ Groups:
 * backMuscles
 * leftMuscles
 * rightMuscles
+
+## Setting up presets on public avatars
+
+OWOVRC only supports triggering sensations via the path `OWO/SensationsTrigger/<sensation>`.
+
+To map parameters of a public/non-modifiable avatar to sensation presets it is necessary to use a separate software (e.g. [TouchOSC](https://hexler.net/touchosc)) which translates the OSC paths and value ranges to OWOVRCs OSC presets path.
