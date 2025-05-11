@@ -87,3 +87,6 @@ Groups:
 OWOVRC only supports triggering sensations via the path `OWO/SensationsTrigger/<sensation>`.
 
 To map parameters of a public/non-modifiable avatar to sensation presets it is necessary to use a separate software (e.g. [TouchOSC](https://hexler.net/touchosc)) which translates the OSC paths and value ranges to OWOVRCs OSC presets path.
+
+Known OSC mappings:
+* [Integration for Raideus' Magic Circle System](https://github.com/sync1211/OWOVRC_Magic-System-Integration)
