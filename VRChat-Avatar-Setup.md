@@ -1,11 +1,12 @@
-## Example avatar
+## Quickstart / Examples
 
-This repository contains an [example avatar package](https://github.com/sync1211/owoskin-vrc/blob/master/Unity/Example%20Avatar.unitypackage), showcasing most avatar specific features.
+This project includes an example avatar package which showcases the avatar specific features of OWOVRC.
+The avatar example Unity Package can be downloaded from the [Releases Page](https://github.com/sync1211/owoskin-vrc/releases) alongside the OWO Skin avatar prefab.
 
 ## Setup Requirements
 * [OWOVRC](https://github.com/sync1211/owoskin-vrc)
 * [VRCFury](https://vrcfury.com/)
-* OWO Skin Avatar prefab (Either from [OWOVRC](https://github.com/sync1211/owoskin-vrc/blob/master/Unity/OWOSkin%20Prefab.unitypackage) or [Shadoki](https://github.com/shadorki/vrc-owo-suit))
+* OWO Skin Avatar prefab (Either from [OWOVRC](https://github.com/sync1211/owoskin-vrc/releasese) or [Shadoki](https://github.com/shadorki/vrc-owo-suit))
 
 ## Setting up OWOSuit colliders (OWOVRC)
 
