@@ -6,7 +6,7 @@ This project contains two executables: `OWOVRC.UI` and `OWOVRC.CLI`.
 
 It provides a comprehensive UI to adjust effect settings on the fly.
 
-![UI](https://github.com/user-attachments/assets/f3c17a69-3cbc-4930-96ff-2ae2cce6d5f4)
+![UI](https://github.com/user-attachments/assets/8277343c-b159-460b-84b9-421eb371ede7)
 
 ### CLI version
 
@@ -14,7 +14,7 @@ It provides a comprehensive UI to adjust effect settings on the fly.
 
 > ***NOTE:*** Due to limitations of the audio library used, `OWOVRC.CLI` does not include any audio based effects at this time.
 
-![grafik](https://github.com/user-attachments/assets/b57196b6-0c3e-4ca7-8064-32aa07832225)
+![CLI](https://github.com/user-attachments/assets/b57196b6-0c3e-4ca7-8064-32aa07832225)
 
 Unlike the UI, the commandline version starts connecting to OWO and VRChat immediately after launching.
 
