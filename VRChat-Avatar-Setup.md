@@ -8,7 +8,7 @@ The avatar example Unity Package can be downloaded from the [Releases Page](http
 * [VRCFury](https://vrcfury.com/)
 * OWO Skin Avatar prefab (Either from [OWOVRC](https://github.com/sync1211/owoskin-vrc/releasese) or [Shadoki](https://github.com/shadorki/vrc-owo-suit))
 
-## Setting up OWOSuit colliders (OWOVRC)
+## Setting up OWOSuit colliders
 
 >***NOTE:*** If your avatar is already set up for Shadoki, you're already good to go!<br/>
 >Avatars that are set up for bHaptics are also supported in limited capacity.
