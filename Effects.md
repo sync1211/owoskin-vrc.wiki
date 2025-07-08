@@ -24,6 +24,10 @@ This dialog allows for the configuration of the maximum intensity applied to eac
 
 ![Dialog for configuring the intensity of each Muscle](https://github.com/user-attachments/assets/22f08ae1-bbff-4ab7-bb1b-8309fd6e56ba)
 
+#### Frequency
+This setting controls the frequency of the sensation triggered by the colliders.<br>
+This settings is identical to the frequency setting in the OWO Sensations Creator.
+
 #### Velocity-Based
 ##### Enabled
 Enables / Disables velocity-based intensity scaling.
@@ -57,7 +61,9 @@ This effect works with any avatar without additional setup.
 >**NOTE:** This effect does not work with most vehicles implementations as they have their own internal speed property. 
 
 ### Settings
-#### Per-Muscle intensities
+#### Min. velocity
+#### Max. velocity
+
 
 ## World / WorldIntegrator (OWI)
 
