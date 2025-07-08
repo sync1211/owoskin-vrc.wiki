@@ -52,7 +52,7 @@ If disabled, the collider sensation will return to the rest intensity after one 
 
 ## Velocity
 
-The Velocity effect triggers wind and impact sensations based on the player's in-game speed and movement direction.
+The Velocity effect triggers wind and impact sensations based on the player's in-game speed and movement direction. (e.g. falling, flings, flying, etc)<br>
 
 This effect works with any avatar without additional setup.
 
@@ -62,7 +62,24 @@ This effect works with any avatar without additional setup.
 
 ### Settings
 #### Min. velocity
+The minimum velocity at which to start triggering the wind sensation.<br>
+The intensity at Min. velocity will be 0% and increases for any value higher than Min. velocity.
+
 #### Max. velocity
+The velocity at which the wind sensation should be at 100%.
+
+#### Ignore when grounded & Ignore when seated
+Disables the wind sensation if the player is standing on the ground/sitting.<br>
+<br>
+These settings can be useful in worlds which move the player.<br>
+<br>
+This setting may not work in every world / vehicle as most vehicles do not update the player's speed.
+
+#### Impact sensation
+If this setting is enabled, it plays a short impact/hit sensation when the player experiences a rapid deceleration. (e.g. when hitting the ground after a fall)
+
+##### Min. impact velocity
+The minimum velocity for the player to reach before the impact sensation to play upon deceleration.
 
 
 ## World / WorldIntegrator (OWI)
@@ -88,7 +105,7 @@ This dialog allows for configuration of the intensity of every sensation receive
 
 If a new sensation is received, it will automatically be added to the list.
 
-The configured intensity of each sensation is based on the configured Intensity setting for this effect.
+The configured intensity of each sensation is based on the configured Intensity setting for this effect.<br>
 ![Dialog for configuring the intensity of each known sensation](https://github.com/user-attachments/assets/7a52f4a8-3a4a-4683-b8cf-8103805bba46)
 
 
