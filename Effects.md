@@ -19,7 +19,7 @@ Refer to the [VRChat Avatar Setup Tutorial](https://github.com/sync1211/owoskin-
 
 
 ### Settings
-#### Per-Muscle intensities
+#### Intensity
 This dialog allows for the configuration of the maximum intensity applied to each muscle.
 
 ![Dialog for configuring the intensity of each Muscle](https://github.com/user-attachments/assets/22f08ae1-bbff-4ab7-bb1b-8309fd6e56ba)
@@ -56,7 +56,8 @@ This effect works with any avatar without additional setup.
 
 >**NOTE:** This effect does not work with most vehicles implementations as they have their own internal speed property. 
 
-//TODO: explain settings
+### Settings
+#### Per-Muscle intensities
 
 ## World / WorldIntegrator (OWI)
 
