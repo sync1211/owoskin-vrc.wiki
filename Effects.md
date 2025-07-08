@@ -40,6 +40,12 @@ This intensity is used for the continuous sensation when idle.
 ##### Speed multiplier
 How much the speed of a collision should impact the intensity of the generated sensation.
 
+##### Decay time
+How many milliseconds it takes for the collision sensation to return to the rest/idle intensity.<br>
+The rest intensity is either the value set in "Min intensity" or 0 if "Continuous sensation when idle" is disabled.<br>
+<br>
+If disabled, the collider sensation will return to the rest intensity after one calculation cycle (100ms)
+
 ## Velocity
 
 The Velocity effect triggers wind and impact sensations based on the player's in-game speed and movement direction.
