@@ -123,8 +123,8 @@ Presets can be imported from files created by the [OWO Sensations Creator](https
 ### Preset options
 
 #### Name
-The name used to trigger the preset.
-Format: //TODO: Add OSC path format
+The name used to trigger the preset. <br>
+See [Triggering presets](https://github.com/sync1211/owoskin-vrc/wiki/VRChat-Avatar-Setup#triggering-presets) for more information.
 
 #### Priority
 
