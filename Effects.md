@@ -13,7 +13,7 @@ A higher priority value will result in the sensation being favored and conflicti
 The Colliders effect uses colliders on avatars to trigger sensations.
 This effect is based on [Shadoki's Avatar Integration](https://github.com/shadorki/vrc-owo-suit) and is compatible with all avatars using this system. 
 
-Refer to the [VRChat Avatar Setup Tutorial](https://github.com/sync1211/owoskin-vrc/wiki/VRChat-Avatar-Setup#setting-up-owosuit-colliders-owovrc) for instructions on how to set up the required colliders for your avatar.
+Refer to the [VRChat Avatar Setup Tutorial](https://github.com/sync1211/owoskin-vrc/wiki/VRChat-Avatar-Setup#setting-up-owosuit-colliders) for instructions on how to set up the required colliders for your avatar.
 
 ![Example avatar with colliders visible](https://github.com/user-attachments/assets/2e84dddb-d2d4-4d34-b84a-206a6ae342d0)
 
