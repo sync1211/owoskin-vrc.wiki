@@ -59,3 +59,7 @@ This warning can safely be ignored.
 OWOVRC cannot send sensations to bHaptics devices.<br/>
 Avatars set up to work with bHaptics colliders will work in a limited capacity.<br/>
 For more information refer to: [Setting up OWOSuit colliders](https://github.com/sync1211/owoskin-vrc/wiki/VRChat-Avatar-Setup#setting-up-owosuit-colliders-owovrc)
+
+## Can the avatar prefabs be used with other integrations (e.g. [Shadoki](https://github.com/shadorki/vrc-owo-suit))?
+
+While not guaranteed, the prefab from the [Avatar Colliders Setup](https://github.com/sync1211/owoskin-vrc/wiki/VRChat-Avatar-Setup#setting-up-owosuit-colliders) is compatible with Shadoki's integration.
