@@ -29,7 +29,7 @@ See [Why is it discouraged to run the program as administrator?](https://github.
 
 By default, the My OWO App only supports one connection at a time.<br/>
 
-However, may be possible to bypass this limit by [using OWO Visualizer as middleware](https://github.com/sync1211/owoskin-vrc/wiki/Running-alongside-other-OWO-integrations)
+However, may be possible to bypass this limit by [[using OWO Visualizer as middleware|Running-alongside-other-OWO-integrations]]
 
 ## Does this program support Linux?
 
@@ -37,12 +37,12 @@ Unfortunately, OWOVRC is only available as a Windows-Native executable.<br/>
 
 However, OWOVRC has been tested to work on Wine 9.18 or later. (YMMV)<br/>
 
-See [Running on Linux](https://github.com/sync1211/owoskin-vrc/wiki/Running-on-Linux) for more details.
+See [[Running on Linux|Running-on-Linux]] for more details.
 
 ## Is it possible to package sensation presets for sharing?
 
 Yes! Simply include the `oscPresets.json` from the application's directory which can be imported via the presets dialog.<br/>   
-For more information see: [Importing existing sensation presets](https://github.com/sync1211/owoskin-vrc/wiki/VRChat-Avatar-Setup#importing-existing-sensation-presets)
+For more information see: [[Importing existing sensation presets|VRChat-Avatar-Setup#importing-existing-sensation-presets]]
 
 ## Why does the "Velocity" effect not work when in a vehicle?
 
@@ -58,8 +58,8 @@ This warning can safely be ignored.
 
 OWOVRC cannot send sensations to bHaptics devices.<br/>
 Avatars set up to work with bHaptics colliders will work in a limited capacity.<br/>
-For more information refer to: [Setting up OWOSuit colliders](https://github.com/sync1211/owoskin-vrc/wiki/VRChat-Avatar-Setup#setting-up-owosuit-colliders-owovrc)
+For more information refer to: [[Setting up OWOSuit colliders|VRChat-Avatar-Setup#setting-up-owosuit-colliders-owovrc]]
 
 ## Can the avatar prefabs be used with other integrations (e.g. [Shadoki](https://github.com/shadorki/vrc-owo-suit))?
 
-While not guaranteed, the prefab from the [Avatar Colliders Setup](https://github.com/sync1211/owoskin-vrc/wiki/VRChat-Avatar-Setup#setting-up-owosuit-colliders) is compatible with Shadoki's integration.
+While not guaranteed, the prefab from the [[Avatar Colliders Setup|VRChat-Avatar-Setup#setting-up-owosuit-colliders]] is compatible with Shadoki's integration.
