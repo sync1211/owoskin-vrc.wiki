@@ -49,7 +49,7 @@ To call a preset, create a boolean parameter named `OWO/SensationsTrigger/<YOUR 
 ![VRC Avatar Parameter driver configuration with a boolean parameter](https://github.com/user-attachments/assets/c319b7e2-8e71-45ad-874f-b1a19fd74160)
 
 >***NOTE:*** Presets will only be triggered if the OSC value changes. Make sure to reset the values to `false` or `0` after triggering presets!</br>
->(See [Interrupt parameter](https://github.com/sync1211/owoskin-vrc/wiki/Effects#interrupt) for stop behavior)
+>(See [[Interrupt parameter|Effects#interrupt]] for stop behavior)
 
 To control the intensity of the sensation preset, create a float parameter instead and set its value to the desired intensity. (1 = 100%)
 
