@@ -1,24 +1,24 @@
 Common problems and their solutions
 
-### OWOVRC disconnects from the MyOWO App once the app is minimized.
+## OWOVRC disconnects from the MyOWO App once the app is minimized.
 
 Make sure that "Let this app run in background" is enabled for MyOWO.</br>
 
 (Changes to this setting will only be applied after restarting MyOWO)
 
-### The colliders effect does not stop for some muscles.
+## The colliders effect does not stop for some muscles.
 
 This is a known quirk of OSC-based colliders where updates may end up lost or received out of order.</br>
 
 In this case the only option is to stop the sensation via the UI.
 
-### OWOVRC does not react to VRChat.
+## OWOVRC does not react to VRChat.
 
 Make sure the OSC port is set to VRChat's **output** port. (See [VRChat ports](https://docs.vrchat.com/docs/osc-overview#vrchat-ports) for default ports)</br>
 
 If you are using VRChat's `--osc` commandline switch, make sure the `senderIP` is set to the IP of the device running OWOVRC.
 
-### The WorldIntegrator client does not trigger any sensations.
+## The WorldIntegrator client does not trigger any sensations.
 
 Make sure debug logging is enabled in the VRChat client.</br>
 
@@ -28,16 +28,16 @@ Check if the latest log file is being updated by the game. Log entries sent by O
 
 If these steps do not work; Set the Log Level in OWOVRC to "Debug" and look a message that says "Found VRChat log at <path>" when starting the connection to OWO. Make sure that `<path>` refers to your VRChat config file.
 
-### OWOVRC displays a warning about running as administrator.
+## OWOVRC displays a warning about running as administrator.
 
 See [[Why does OWOVRC display a warning when running as administrator?|FAQ#why-does-owovrc-display-a-warning-when-running-as-administrator]].
 
-### OWOVRC creates JSON files in my user directory. OWOVRC forgets settings when run via a shortcut.
+## OWOVRC creates JSON files in my user directory. OWOVRC forgets settings when run via a shortcut.
 
 OWOVRC saves its settings as JSON files in its working directory.</br>
 
 When running OWOVRC from a shortcut, the settings will be saved in the "Start in" field defined within the shortcut.
 
-### A message about a missing Framework is displayed when trying to start OWOVRC.
+## A message about a missing Framework is displayed when trying to start OWOVRC.
 
 Make sure the [.NET 9.0 Desktop Runtime (x64)](https://dotnet.microsoft.com/en-us/download/dotnet/9.0/runtime) is installed.
