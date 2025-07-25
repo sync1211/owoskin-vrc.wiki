@@ -10,9 +10,9 @@ These files are used to store the programs settings and preferences.<br/>
 
 While it is possible to modify them by hand, it is recommended to use the user-interface for configuration instead.<br/>
 
-## Why does this program display a warning when running as administrator?<br/>
+## Why does OWOVRC display a warning when running as administrator?<br/>
 
-While I take great efforts to make this program as secure as possible, VRChat -like any popular online game- has a lot of trolls and bad actors.
+While I take great efforts to make OWOVRC as secure as possible, VRChat -like any popular online game- has a lot of trolls and bad actors.
 
 
 To minimize the impact of a potential exploit (like the [infamous Log4Shell vulnerability](https://en.m.wikipedia.org/wiki/Log4Shell) in Java applications), it is recommended to avoid running the program as administrator.
@@ -23,7 +23,7 @@ Only applications running as administrator can receive data on ports below 1024.
 
 This restriction is hard-coded and cannot be bypassed by running the program as administrator.<br/>
 
-See [Why is it discouraged to run the program as administrator?](https://github.com/sync1211/owoskin-vrc/wiki/FAQ#why-does-this-program-display-a-warning-when-running-as-administrator) for more information.
+See [[Why is it discouraged to run the program as administrator?|FAQ#why-does-owovrc-display-a-warning-when-running-as-administrator]] for more information.
 
 ## Can I run this program alongside other OWO integrations?
 
