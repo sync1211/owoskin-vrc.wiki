@@ -24,6 +24,8 @@ If you are using VRChat's `--osc` [commandline switch](https://docs.vrchat.com/d
 
 ## The WorldIntegrator client does not trigger any sensations.
 
+Disconnect and re-connect OWOVRC from OWO.
+
 Make sure debug logging is enabled in the VRChat client.</br>
 
 Delete all log files (prefixed with `output_log_`) in `%userprofile%\AppData\LocalLow\VRChat\VRChat`.</br>
