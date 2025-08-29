@@ -45,5 +45,6 @@ Make sure the [.NET 9.0 Desktop Runtime (x64)](https://dotnet.microsoft.com/en-u
 ## The WorldIntegrator effect stops working after restarting VRChat
 
 Please disconnect and re-connect OWOVRC from the OWO when restarting VRChat to clear the runtime state of each effect. (Settings won't be affected)
-<br>
+</br>
+</br>
 WorldIntegrator works by reading VRChat's debug log file. Restarting VRChat can result in a new debug log file to be created while WorldIntegrator is still using the log from the previous session.
