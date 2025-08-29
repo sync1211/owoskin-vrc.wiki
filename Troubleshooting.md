@@ -14,9 +14,13 @@ In this case the only option is to stop the sensation via the UI.
 
 ## OWOVRC does not react to VRChat.
 
+Click "Reset config" in the VRChat OSC settings before connecting to OWO.</br>
+
+If this does not work, delete the cached avatar OSC settings at `%userprofile%\AppData\LocalLow\VRChat\VRChat\OSC`.
+
 Make sure the OSC port is set to VRChat's **output** port. (See [VRChat ports](https://docs.vrchat.com/docs/osc-overview#vrchat-ports) for default ports)</br>
 
-If you are using VRChat's `--osc` commandline switch, make sure the `senderIP` is set to the IP of the device running OWOVRC.
+If you are using VRChat's `--osc` [commandline switch](https://docs.vrchat.com/docs/launch-options#launch-option-list), make sure that `outIP` is set to the IP of the device running OWOVRC.
 
 ## The WorldIntegrator client does not trigger any sensations.
 
@@ -27,6 +31,12 @@ Delete all log files (prefixed with `output_log_`) in `%userprofile%\AppData\Loc
 Check if the latest log file is being updated by the game. Log entries sent by OWI will contain the string "VRC_OWO_WorldIntegration".</br>
 
 If these steps do not work; Set the Log Level in OWOVRC to "Debug" and look a message that says "Found VRChat log at <path>" when starting the connection to OWO. Make sure that `<path>` refers to your VRChat config file.
+
+## The WorldIntegrator effect stops working after restarting VRChat
+
+Please disconnect and re-connect OWOVRC from the OWO when restarting VRChat to clear the runtime state of each effect. (Settings won't be affected)</br>
+
+WorldIntegrator works by reading VRChat's debug log file. Restarting VRChat can result in a new debug log file to be created while WorldIntegrator is still using the log from the previous session.
 
 ## OWOVRC displays a warning about running as administrator.
 
@@ -41,9 +51,3 @@ When running OWOVRC from a shortcut, the settings will be saved in the "Start in
 ## A message about a missing Framework is displayed when trying to start OWOVRC.
 
 Make sure the [.NET 9.0 Desktop Runtime (x64)](https://dotnet.microsoft.com/en-us/download/dotnet/9.0/runtime) is installed.
-
-## The WorldIntegrator effect stops working after restarting VRChat
-
-Please disconnect and re-connect OWOVRC from the OWO when restarting VRChat to clear the runtime state of each effect. (Settings won't be affected)</br>
-
-WorldIntegrator works by reading VRChat's debug log file. Restarting VRChat can result in a new debug log file to be created while WorldIntegrator is still using the log from the previous session.
