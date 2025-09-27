@@ -12,7 +12,7 @@ It provides a comprehensive UI to adjust effect settings on the fly.
 
 `OWOVRC.CLI` is a simplified commandline-only version of the application for use in scripts.
 
-> ***NOTE:*** Due to limitations of the audio library used, `OWOVRC.CLI` does not include any audio based effects at this time.
+> ***NOTE:*** Due to limitations of the audio library used, `OWOVRC.CLI` does not include any audio based effects at this time.<br>If you want to use the CLI version with the audio effect, you can include it by disabling [Native AOT](https://learn.microsoft.com/en-us/dotnet/core/deploying/native-aot/?tabs=windows%2Cnet8) and [trimming](https://learn.microsoft.com/en-us/dotnet/core/deploying/trimming/trim-self-contained) in the compilation options.
 
 ![CLI](https://github.com/user-attachments/assets/b57196b6-0c3e-4ca7-8064-32aa07832225)
 
