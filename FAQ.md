@@ -27,9 +27,7 @@ See [[Why is it discouraged to run the program as administrator?|FAQ#why-does-ow
 
 ## Can I run this program alongside other OWO integrations?
 
-By default, the My OWO App only supports one connection at a time.<br/>
-
-However, may be possible to bypass this limit by [[using OWO Visualizer as middleware|Running-alongside-other-OWO-integrations]]
+By default, the My OWO App only supports one connection at a time.
 
 ## Does this program support Linux?
 
