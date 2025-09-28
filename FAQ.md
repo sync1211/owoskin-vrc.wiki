@@ -52,6 +52,8 @@ World creators are welcome to update the values themselves or use [OWO WorldInte
 The warning "Failed to load X effect settings: file does not exist" appears on first startup as there are no saved settings to load.<br/>
 This warning can be ignored if no settings have been changed.
 
+For more information see: [[What are the .json files that appear in the program's directory?|FAQ#what-are-the-json-files-that-appear-in-the-programs-directory]]
+
 ## Does this program work with bHaptics?
 
 OWOVRC cannot send sensations to bHaptics devices.<br/>
