@@ -60,6 +60,11 @@ This effect works with any avatar without additional setup.
 
 >**NOTE:** This effect does not work with most vehicles implementations as they have their own internal speed property. 
 
+This effect includes a player velocity monitor, which displays the player's current speed and movement direction.
+
+![Player velocity monitor](https://github.com/user-attachments/assets/4890f0e9-da7a-42bb-bcfc-999877c7f73d)
+
+
 ### Settings
 #### Min. velocity
 The minimum velocity at which to start triggering the wind sensation.<br>
