@@ -98,16 +98,17 @@ Additionally, debug logging has to be enabled in the VRChat client, as OWI uses 
 The number of milliseconds to wait between checking the VRChat debug log for new sensations.
 
 #### Intensity
-The global intensity value for this effect.
+![Dialog for configuring the per-muscle intensity](https://github.com/user-attachments/assets/ba81f4c6-124a-4269-a836-9bf91a1e2f1f)
+
+The per-muscle intensity scale for this effect.
 
 #### Per-Sensation intensity
 This dialog allows for configuration of the intensity of every sensation received from Worlds.
 
 If a new sensation is received, it will automatically be added to the list.
 
-The configured intensity of each sensation is based on the configured Intensity setting for this effect.<br>
+The configured intensity of each sensation is based on the Intensity setting for this effect.<br>
 ![Dialog for configuring the intensity of each known sensation](https://github.com/user-attachments/assets/7a52f4a8-3a4a-4683-b8cf-8103805bba46)
-
 
 ## Presets
 
