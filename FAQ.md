@@ -49,8 +49,8 @@ World creators are welcome to update the values themselves or use [OWO WorldInte
 
 ## Why does the program show a warning about a missing file on first startup?
 
-The warning "Failed to load X effect settings: file does not exist" appears on first startup as the settings files have not yet been created.   
-This warning can safely be ignored.
+The warning "Failed to load X effect settings: file does not exist" appears on first startup as there are no saved settings to load.<br/>
+This warning can be ignored if no settings have been changed.
 
 ## Does this program work with bHaptics?
 
