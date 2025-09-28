@@ -12,10 +12,10 @@ While it is possible to modify them by hand, it is recommended to use the user-i
 
 ## Why does OWOVRC display a warning when running as administrator?<br/>
 
-While I take great efforts to make OWOVRC as secure as possible, VRChat -like any popular online game- has a lot of trolls and bad actors.
+It is not advised to run applications as administrator unless absolutely required.<br/>
+OWOVRC does not access any administrator-only resources and, as such, does not need to be ran as administrator.
 
-
-To minimize the impact of a potential exploit (like the [infamous Log4Shell vulnerability](https://en.m.wikipedia.org/wiki/Log4Shell) in Java applications), it is recommended to avoid running the program as administrator.
+While OWOVRC should be 100% safe, it is better to be safe than sorry when dealing with data produced by user-generated content -Henceforth the warning.
 
 ## Why can't I choose an OSC a port below 1024?
 
