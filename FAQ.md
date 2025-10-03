@@ -1,3 +1,8 @@
+## Why do I get a Windows Firewall popup when launching OWOVRC for the first time?
+
+OWOVRC may trigger a Windows Firewall dialog to open on first launch as it receives data over the network (OSC).<br/>
+A firewall exception for OWOVRC is only needed when running OWOVRC on a separate device from VRChat as Windows Firewall will block incoming OSC messages otherwise.
+
 ## What are the `.pdb` files included in the download?
 
 PDB files contain additional data about a program to make debugging easier.<br/>
