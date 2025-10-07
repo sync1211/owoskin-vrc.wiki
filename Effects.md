@@ -52,7 +52,7 @@ If disabled, the collider sensation will return to the rest intensity after one 
 
 ## Velocity
 
-The Velocity effect triggers wind and impact sensations based on the player's in-game speed and movement direction. (e.g. falling, flings, flying, etc)<br>
+The Velocity effect triggers awind sensation based on the player's in-game speed and movement direction. (e.g. falling or flying)<br>
 
 This effect works with any avatar without additional setup.
 
@@ -80,12 +80,28 @@ These settings can be useful in worlds which move the player.<br>
 <br>
 This setting may not work in every world / vehicle as most vehicles do not update the player's speed.
 
-#### Impact sensation
-If this setting is enabled, it plays a short impact/hit sensation when the player experiences a rapid deceleration. (e.g. when hitting the ground after a fall)
 
-##### Min. impact velocity
-The minimum velocity for the player to reach before the impact sensation to play upon deceleration.
+## Inertia
 
+The Inertia effect triggers impact and launch sensations based on the player's in-game acceleration. (e.g. falling or being thrown around)
+
+Just like the Velocity effect, this effect uses the player's movement data and does not require setup. (It may also not work in vehicles either)
+
+### Settings
+#### Min. velocity
+The minimum velocity difference at which to trigger the impact or launch sensations.<br>
+The intensity at Min. velocity will be 0% and increases for any value higher than Min. velocity.
+
+#### Max. velocity
+The velocity at which the impact or launch sensation should be at 100%.
+
+#### Ignore when grounded & Ignore when seated
+Disables the sensations if the player is standing on the ground/sitting.<br>
+<br>
+These settings can be useful in worlds which move the player.<br>
+
+#### Activate on Acceleration & Deceleration
+Controls in which cases to trigger sensations (only on acceleration, only on deceleration or on both)
 
 ## World / WorldIntegrator (OWI)
 
