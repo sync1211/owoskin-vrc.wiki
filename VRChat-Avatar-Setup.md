@@ -63,21 +63,22 @@ For example: `OWO/SensationsTrigger/<YOUR PRESET NAME>/arm_r` will apply the sen
 >**NOTE:** The sensation needs to be exported with "Export with muscles" set to OFF to be able to control what muscles it runs on!<br/>
 >If no muscle is specified (i.e. if it's triggered via `OWO/SensationsTrigger/<YOUR PRESET NAME>`) the sensation will play on all muscles!  
 
-The following muscles and groups are supported (case-sensitive):
+The following muscles and groups are supported:
 
-Muscles:
-* pectoral_r
-* pectoral_l
-* abdominal_r
-* abdominal_l
-* arm_r
-* arm_l
-* dorsal_r
-* dorsal_l
-* lumbar_r
-* lumbar_l
+Muscles: (case-insensitive)
+* Pectoral_R
+* Pectoral_L
+* Abdominal_R
+* Abdominal_L
+* Arm_R
+* Arm_L
+* Dorsal_R
+* Dorsal_L
+* Lumbar_R
+* Lumbar_L
 
-Groups:
+
+Groups: (case-sensitive)
 * all
 * upperChest
 * frontMuscles
