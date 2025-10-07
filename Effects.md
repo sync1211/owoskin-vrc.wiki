@@ -87,6 +87,10 @@ The Inertia effect triggers impact and launch sensations based on the player's i
 
 Just like the Velocity effect, this effect uses the player's movement data and does not require setup. (It may also not work in vehicles either)
 
+This effect includes a player velocity history graph, which displays the player's speed over a short period of time.
+
+![Player speed history monitor](https://github.com/user-attachments/assets/507e1ad4-4cb6-43d3-883c-a74215e1c5f7)
+
 ### Settings
 #### Min. velocity
 The minimum velocity difference at which to trigger the impact or launch sensations.<br>
