@@ -1,10 +1,9 @@
-### Introduction
+## Introduction
 * [[Get Started|Home]]
 * [[Version differences|UI-vs-CLI-Version]]
 
-<hr/>
 
-### Configuration
+## Configuration
 * [[Effects||Effects]]
     * [[Colliders|Effects#colliders]]
     * [[Velocity|Effects#Velocity]]
@@ -14,13 +13,9 @@
     * [[Audio|Effects#Audio]]
 * [[Launch options|Launch options]]
 
-<hr/>
-
-### Troubleshooting
+## Troubleshooting
 * [[Troubleshooting|Troubleshooting]]
 * [[Linux guide|Running on Linux]]
 
-<hr/>
-
-### FAQ
+## FAQ
 * [[FAQ|FAQ]]
