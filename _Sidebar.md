@@ -4,7 +4,7 @@
 
 
 ## Configuration
-* [[Effects||Effects]]
+* [[Effects|Effects]]
     * [[Colliders|Effects#colliders]]
     * [[Velocity|Effects#Velocity]]
     * [[Inertia|Effects#Inertia]]
