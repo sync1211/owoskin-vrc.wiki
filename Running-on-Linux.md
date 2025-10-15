@@ -1,4 +1,7 @@
-⚠️ Support for Linux is provided on a **best-effort basis** and may introduce bugs that cannot be reproduced on Windows!
+⚠️ Support for Linux is still experimental and may introduce bugs that cannot be reproduced on Windows!
+
+>**NOTE:** Currently, only [[`OWOVRC.CLI`|UI-vs-CLI-Version#cli-version]] has native support for Linux.<br/>
+However, the UI version can be run using Wine.
 
 ## Known issues
 * Audio effects may not work on all distros.
