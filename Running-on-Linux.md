@@ -1,6 +1,6 @@
 ⚠️ Support for Linux is still experimental and may introduce bugs that cannot be reproduced on Windows!
 
->**NOTE:** Currently, only [[`OWOVRC.CLI`|UI-vs-CLI-Version#cli-version]] has native support for Linux.<br/>
+>**NOTE:** Currently, only [[OWOVRC.CLI|UI-vs-CLI-Version#cli-version]] has native support for Linux.<br/>
 However, the UI version can be run using Wine.
 
 ## Known issues
