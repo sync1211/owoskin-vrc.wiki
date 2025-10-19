@@ -6,11 +6,11 @@ Make sure that "Let this app run in background" is enabled for MyOWO.</br>
 
 (Changes to this setting will only be applied after restarting MyOWO)
 
-## The colliders effect does not stop for some muscles.
+## The colliders effect stops after a few seconds.
 
-This is a known quirk of OSC-based colliders where updates may end up lost or received out of order.</br>
+This can happen if the colliders have not sent an update within a set number of calculation cycles.<br/>
 
-In this case the only option is to stop the sensation via the UI.
+This value can be increased within the colliders config file `colliders.json`.
 
 ## OWOVRC does not react to VRChat.
 
