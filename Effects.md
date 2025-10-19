@@ -24,9 +24,6 @@ This dialog allows for the configuration of the maximum intensity applied to eac
 
 ![Dialog for configuring the intensity of each Muscle](https://github.com/user-attachments/assets/22f08ae1-bbff-4ab7-bb1b-8309fd6e56ba)
 
-#### Frequency
-This setting controls the frequency of the sensation triggered by the colliders.<br>
-This settings is identical to the frequency setting in the OWO Sensations Creator.
 
 #### Velocity-Based
 ##### Enabled
@@ -44,15 +41,23 @@ This intensity is used for the continuous sensation when idle.
 ##### Speed multiplier
 How much the speed of a collision should impact the intensity of the generated sensation.
 
+#### Decay
 ##### Decay time
 How many milliseconds it takes for the collision sensation to return to the rest/idle intensity.<br>
 The rest intensity is either the value set in "Min intensity" or 0 if "Continuous sensation when idle" is disabled.<br>
 <br>
 If disabled, the collider sensation will return to the rest intensity after one calculation cycle (100ms)
 
+##### Apply on exit & Apply on change
+
+Controls when to apply the intensity decay.<br>
+
+* "Apply on Exit" causes the intensity to gradually decrease if an object exits the collider instead of stopping the sensation immediately.
+* "Apply on change" applies a smoothing effect to collisions by gradually decreasing the intensity between collider updates instead of jumping to a lower intensity value.
+
 ## Velocity
 
-The Velocity effect triggers awind sensation based on the player's in-game speed and movement direction. (e.g. falling or flying)<br>
+The Velocity effect triggers a wind sensation based on the player's in-game speed and movement direction. (e.g. falling or flying)<br>
 
 This effect works with any avatar without additional setup.
 
