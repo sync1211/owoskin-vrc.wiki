@@ -67,7 +67,7 @@ This effect works with any avatar without additional setup.
 
 This effect includes a player velocity monitor, which displays the player's current speed and movement direction.
 
-![Player velocity monitor](https://github.com/user-attachments/assets/4890f0e9-da7a-42bb-bcfc-999877c7f73d)
+![Player velocity monitor](https://github.com/user-attachments/assets/c3b4d845-d29f-420d-9df6-63ee3ee70ba2)
 
 
 ### Settings
