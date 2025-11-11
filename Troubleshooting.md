@@ -20,7 +20,7 @@ If this does not work, delete the cached avatar OSC settings at `%userprofile%\A
 
 Make sure the OSC port is set to VRChat's **output** port. (See [VRChat ports](https://docs.vrchat.com/docs/osc-overview#vrchat-ports) for default ports)</br>
 
-If you are using VRChat's `--osc` [commandline switch](https://docs.vrchat.com/docs/launch-options#launch-option-list), make sure that `outIP` is set to the IP of the device running OWOVRC.
+If you are using VRChat's `--osc` [commandline switch](https://docs.vrchat.com/docs/launch-options#launch-option-list), make sure that `outIP` is set to the IP of the device running OWOVRC and that OWOVRC is not blocked by your firewall.
 
 ## The WorldIntegrator client does not trigger any sensations.
 
