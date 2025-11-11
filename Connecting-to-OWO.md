@@ -1,0 +1,29 @@
+>**NOTE:** The default connection settings don't need to be changed, if OWOVRC, VRChat and the MyOWO app are running on the same device.
+
+## Connection settings
+
+The connection settings are located at the top of the main dialog.
+![Main dialog](https://github.com/user-attachments/assets/99b14504-e0f1-4444-831a-398b715f151e)
+
+These settings set the IP-Address of the MyOWO app (OWO IP) as well as the port used to receive data from VRChat (OSC Port).<br>
+By default, the IP-Address is set to `127.0.0.1`, which always refers to the local computer.
+
+## Auto-Detect MyOWO app
+
+Clicking on the 🔎-Button next to the OWO IP field will start a scan for devices running the MyOWO App on the local network.
+![MyOWO search dialog](https://github.com/user-attachments/assets/58ded4f0-6bae-4be1-b9e6-c24f5c84f4da)
+
+Once an entry is selected, its IP-Address will be loaded into the OWO IP field.
+
+
+## VRChat OSC connection
+
+OWOVRC uses the [OSC Protocol](https://docs.vrchat.com/docs/osc-overview) to receive data from VRChat.<br>
+
+If VRChat is not running on the same computer as OWOVRC, VRChat needs to be launched with the [`--osc=<IP>:<port>` VRChat launch option](https://docs.vrchat.com/docs/launch-options#launch-option-list).<br>
+In this case `<IP>` is the IP-Address of the computer running OWOVRC and `<port>` is the port specified in the "OSC Port" field (default: 9001).
+<br>
+Each port may only be used by a single program at a time.<br>
+When using multiple OSC programs, via [VRCOSC](https://github.com/VolcanicArts/VRCOSC) or [VRCRouter](https://github.com/valuef/VRCRouter) for example, the port number needs to be changed to a port number that is not currently in use.
+
+>**NOTE:** Only ports from 1025-65535 can be used by OWOVRC. Refer to the [[FAQ|FAQ#why-cant-i-choose-an-osc-a-port-below-1024]] for more information.
