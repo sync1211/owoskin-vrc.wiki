@@ -4,6 +4,7 @@
 
 
 ## Configuration
+* [[Connection Settings|Connection-setup]]
 * [[Avatar Setup|VRChat-Avatar-Setup]]
     * [[Examples|VRChat-Avatar-Setup#quickstart--examples]]
     * [[Colliders|VRChat-Avatar-Setup#setting-up-owosuit-colliders]]
