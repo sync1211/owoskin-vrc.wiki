@@ -8,6 +8,14 @@ The connection settings are located at the top of the main dialog.
 These settings set the IP-Address of the MyOWO app (OWO IP) as well as the port used to receive data from VRChat (OSC Port).<br>
 By default, the IP-Address is set to `127.0.0.1`, which always refers to the local computer.
 
+## Connecting to OWO
+
+After starting OWOVRC it will show up as "Unknown Game" in the "Game connection" section.
+
+![MyOWO app](https://github.com/user-attachments/assets/77dd5f6d-206b-46fe-89b5-44671bfd1439)
+
+For detailed instructions refer to the [How to play games](https://owogame.com/help/getting-started/3-how-to-play-games/) section in the [OWOGame manual](https://owogame.com/help/getting-started/).
+
 ## Auto-Detect MyOWO app
 
 Clicking on the 🔎-Button next to the OWO IP field will start a scan for devices running the MyOWO App on the local network.
