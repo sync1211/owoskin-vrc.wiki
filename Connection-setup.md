@@ -1,4 +1,6 @@
->**NOTE:** The default connection settings don't need to be changed, if OWOVRC, VRChat and the MyOWO app are running on the same device.
+
+>[!Tip]
+>The default connection settings don't need to be changed, if OWOVRC, VRChat and the MyOWO app are running on the same device.
 
 ## Connection settings
 
@@ -34,4 +36,5 @@ In this case `<IP>` is the IP-Address of the computer running OWOVRC and `<port>
 Each port may only be used by a single program at a time.<br>
 When using multiple OSC programs, via [VRCOSC](https://github.com/VolcanicArts/VRCOSC) or [VRCRouter](https://github.com/valuef/VRCRouter) for example, the port number needs to be changed to a port number that is not currently in use.
 
->**NOTE:** Only ports from 1025-65535 can be used by OWOVRC. Refer to the [[FAQ|FAQ#why-cant-i-choose-an-osc-a-port-below-1024]] for more information.
+>[!NOTE]
+>Only ports from 1025-65535 can be used by OWOVRC. Refer to the [[FAQ|FAQ#why-cant-i-choose-an-osc-a-port-below-1024]] for more information.
