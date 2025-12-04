@@ -63,7 +63,8 @@ This effect works with any avatar without additional setup.
 
 (This is done by reading the `VelocityX`, `VelocityY`, `VelocityZ` and `VelocityMagnitude` properties present on all avatars by default)
 
->**NOTE:** This effect does not work with most vehicles implementations as they have their own internal speed property. 
+>[!Important]
+>This effect does not work with most vehicles implementations as they have their own internal speed property. 
 
 This effect includes a player velocity monitor, which displays the player's current speed and movement direction.
 
@@ -201,7 +202,8 @@ To find the correct decibel values for your use case, you can use the build-in a
 
 The audio device can be changed via the "Select Device" button.
 
->**NOTE:** The audio source is processed as stereo. Mono audio devices may result in inaccurate results!
+>[!Note]
+>The audio source is processed as stereo. Mono audio devices may result in inaccurate results!
 
 Similar to other effects, the affected muscles and their maximum intensity for each channel can be adjusted via the "Configure" button.
 
