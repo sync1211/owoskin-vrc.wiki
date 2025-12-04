@@ -13,7 +13,8 @@ However, the UI version can be run using Wine.
 
 ## Running via Wine
 
->**NOTE:** You will need at least **Wine 9.18** to run OWOVRC! If your distro does not provide this version, try [[running it via Bottles|Running-on-Linux#running-via-bottles]].
+>[!Important]
+>You will need at least **Wine 9.18** to run OWOVRC! If your distro does not provide this version, try [[running it via Bottles|Running-on-Linux#running-via-bottles]].
 
 
 * Install Wine and Wine-Mono via your preferred method. 
