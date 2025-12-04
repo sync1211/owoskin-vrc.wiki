@@ -9,8 +9,8 @@ The avatar example Unity Package can be downloaded from the [Releases Page](http
 * OWO Skin Avatar prefab (Either from [OWOVRC](https://github.com/sync1211/owoskin-vrc/releases) or [Shadoki](https://github.com/shadorki/vrc-owo-suit))
 
 ## Setting up OWOSuit colliders
-
->***NOTE:*** If your avatar is already set up for Shadoki, you're already good to go!<br/>
+>[!Note]
+>If your avatar is already set up for Shadoki, you're already good to go!<br/>
 >Avatars that are set up for bHaptics are also supported in limited capacity.
 
 [OWOVRC avatar.webm](https://github.com/user-attachments/assets/a4741cda-6fa0-4407-882c-816d2fe864e7)
@@ -48,7 +48,8 @@ To call a preset, create a boolean parameter named `OWO/SensationsTrigger/<YOUR 
 
 ![VRC Avatar Parameter driver configuration with a boolean parameter](https://github.com/user-attachments/assets/c319b7e2-8e71-45ad-874f-b1a19fd74160)
 
->***NOTE:*** Presets will only be triggered if the OSC value changes. Make sure to reset the values to `false` or `0` after triggering presets!</br>
+>[!Important]
+>Presets will only be triggered if the OSC value changes. Make sure to reset the values to `false` or `0` after triggering presets!</br>
 >(See [[Interrupt parameter|Effects#interrupt]] for stop behavior)
 
 To control the intensity of the sensation preset, create a float parameter instead and set its value to the desired intensity. (1 = 100%)
@@ -60,7 +61,8 @@ To control the intensity of the sensation preset, create a float parameter inste
 To apply a preset to a specific set of muscles, append the muscles/muscle group to the name of the preset.<br/>
 For example: `OWO/SensationsTrigger/<YOUR PRESET NAME>/arm_r` will apply the senstion to the right arm only.
 
->**NOTE:** The sensation needs to be exported with "Export with muscles" set to OFF to be able to control what muscles it runs on!<br/>
+>[!Important]
+>The sensation needs to be exported with "Export with muscles" set to OFF to be able to control what muscles it runs on!<br/>
 >If no muscle is specified (i.e. if it's triggered via `OWO/SensationsTrigger/<YOUR PRESET NAME>`) the sensation will play on all muscles!  
 
 The following muscles and groups are supported:
