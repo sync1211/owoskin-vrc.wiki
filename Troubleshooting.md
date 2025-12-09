@@ -50,6 +50,10 @@ OWOVRC saves its settings as JSON files in its working directory.</br>
 
 When running OWOVRC from a shortcut, the settings will be saved in the "Start in" field defined within the shortcut.
 
+## VRChat is stuck on a black screen if started while OWOVRC is running
+
+OWOVRC may sometimes block access to the VRChat debug log. To remedy this, make sure OWOVRC is in the "stopped" state before launching VRChat.
+
 ## A message about a missing Framework is displayed when trying to start OWOVRC.
 
 Make sure the [.NET 9.0 Desktop Runtime (x64)](https://dotnet.microsoft.com/en-us/download/dotnet/9.0/runtime) is installed.
