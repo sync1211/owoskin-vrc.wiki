@@ -6,8 +6,8 @@
 ## Configuration
 * [[Connection Settings|Connection-setup]]
 * [[Avatar Setup|VRChat-Avatar-Setup]]
-    * [[Colliders setup|Avatar-Colliders-Setup]]
-    * [[Sensation preset triggers|Sensation-Presets-Setup]]
+    * [[Colliders Setup|Avatar-Colliders-Setup]]
+    * [[Sensation Preset Triggers|Sensation-Presets-Setup]]
 * [[Effects|Effects]]
     * [[Colliders|Effects#colliders]]
     * [[Velocity|Effects#Velocity]]
