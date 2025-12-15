@@ -3,7 +3,7 @@ OWOVRC's collider prefab only interacts with parts of an avatar via the standard
 To interact with other aspects of an avatar, additional contacts are required.
 
 ## Additional contact setup
-![Additional Avatar Contacts for Combat interactions](https://github.com/user-attachments/assets/62083139-08c6-4635-be3b-f0c0e85e8b42)
+![Additional Avatar Contacts for Combat interactions](https://github.com/user-attachments/assets/3572972b-33b0-4eed-a5d9-5fafefdcf788)
 
 A package containing additional contact setups can be downloaded from the [Releases Page](https://github.com/sync1211/owoskin-vrc/releases).<br>
 These contain prefabs for setting up additional VRChat Contact Receivers for different types of interactions as well as an example item which utilizes these setups.<br>
