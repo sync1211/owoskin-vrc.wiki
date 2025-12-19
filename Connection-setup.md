@@ -1,11 +1,11 @@
 
 >[!Tip]
->The default connection settings don't need to be changed, if OWOVRC, VRChat and the MyOWO app are running on the same device.
+>The default connection settings don't need to be changed if OWOVRC, VRChat and the MyOWO app are running on the same device.
 
 ## Connection settings
 
 The connection settings are located at the top of the main dialog.
-![Main dialog](https://github.com/user-attachments/assets/99b14504-e0f1-4444-831a-398b715f151e)
+![Main window](https://github.com/user-attachments/assets/67347844-0fa3-40b0-84eb-f953a58826ee)
 
 These settings set the IP-Address of the MyOWO app (OWO IP) as well as the port used to receive data from VRChat (OSC Port).<br>
 By default, the IP-Address is set to `127.0.0.1`, which always refers to the local computer.
@@ -15,6 +15,7 @@ By default, the IP-Address is set to `127.0.0.1`, which always refers to the loc
 After starting OWOVRC it will show up as "Unknown Game" in the "Game connection" section.
 
 ![MyOWO app](https://github.com/user-attachments/assets/77dd5f6d-206b-46fe-89b5-44671bfd1439)
+
 
 For detailed instructions refer to the [How to play games](https://owogame.com/help/getting-started/3-how-to-play-games/) section in the [OWOGame manual](https://owogame.com/help/getting-started/).
 
@@ -26,7 +27,14 @@ Clicking on the 🔎-Button next to the OWO IP field will start a scan for devic
 Once an entry is selected, its IP-Address will be loaded into the OWO IP field.
 
 
-## VRChat OSC connection
+## Automatic OSC connection
+
+When the "Auto" checkbox next to the OSC Port field is checked, OWOVRC will be visible to any local VRChat clients via the [OSCQuery](https://docs.vrchat.com/docs/oscquery) protocol.<br>
+On successful connection VRChat will display a popup message stating that it is sending data to OWOVRC.<br>
+![VRChat connection popup](https://github.com/user-attachments/assets/7510afa8-a12a-430f-beb5-77d292413932)
+
+
+## VRChat OSC port
 
 OWOVRC uses the [OSC Protocol](https://docs.vrchat.com/docs/osc-overview) to receive data from VRChat.<br>
 
