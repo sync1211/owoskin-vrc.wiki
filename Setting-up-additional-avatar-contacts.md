@@ -1,6 +1,6 @@
 OWOVRC's collider prefab only interacts with parts of an avatar via the standard "Body" contact tags of the VRChat SDK. (e.g. "Body Parts > Hand")
 <br>
-To interact with other aspects of an avatar, additional contacts are required.
+However, VRChat has recently added [additional built-in contact tags](https://creators.vrchat.com/common-components/contacts/built-in-contact-tags#object-traits) for object/world interactions.
 
 ## Additional contact setup
 ![Additional Avatar Contacts for Combat interactions](https://github.com/user-attachments/assets/3572972b-33b0-4eed-a5d9-5fafefdcf788)
