@@ -66,6 +66,6 @@ If unconfigured, the default values for the body colliders may cause them to be 
 </br>
 To debug this enable the Contacts Overlay through the VRChat settings and check if the OWOSkin contacts intersect with the body colliders of the avatar you want to interact with.</br>
 
-![Radial Menu: Options -> Avatar -> Avatar Overlay -> Contacts]https://github.com/user-attachments/assets/7cc0eced-3f56-4aff-ba47-533e508b6442)
+![Radial Menu: Options -> Avatar -> Avatar Overlay -> Contacts](https://github.com/user-attachments/assets/7cc0eced-3f56-4aff-ba47-533e508b6442)
 
 
