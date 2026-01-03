@@ -57,3 +57,15 @@ OWOVRC may sometimes block access to the VRChat debug log. To remedy this, make 
 ## A message about a missing Framework is displayed when trying to start OWOVRC.
 
 Make sure the [.NET 9.0 Desktop Runtime (x64)](https://dotnet.microsoft.com/en-us/download/dotnet/9.0/runtime) is installed.
+
+## Colliders don't work when interacting with some avatars
+
+OWOVRC uses VRChat's body colliders for collision detection. The size and location of these colliders are determined by the avatar creator.</br>
+If unconfigured, the default values for the body colliders may cause them to be too small or in a different location entirely.</br>
+
+</br>
+To debug this enable the Contacts Overlay through the VRChat settings and check if the OWOSkin contacts intersect with the body colliders of the avatar you want to interact with.</br>
+
+![Radial Menu: Options -> Avatar -> Avatar Overlay -> Contacts]https://github.com/user-attachments/assets/7cc0eced-3f56-4aff-ba47-533e508b6442)
+
+
