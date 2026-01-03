@@ -15,4 +15,7 @@ It is assumed that you have already installed the [My OWO App](https://owogame.c
 5. Click "Start" to connect to the MyOWO App. (If something does not work, check out the [[Connection Settings page|Connection-setup]] for more info)
 6. Enjoy
 
+### Quickstart video
+
+https://github.com/user-attachments/assets/3ebda5ec-346a-46e9-a57a-234987e157e4
 
