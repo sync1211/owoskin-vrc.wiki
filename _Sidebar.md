@@ -7,7 +7,7 @@
 * [[Connection Settings|Connection-setup]]
 * [[Avatar Setup|VRChat-Avatar-Setup]]
     * [[Colliders Setup|Avatar-Colliders-Setup]]
-    * [[Sensation Preset Triggers|Sensation-Presets-Setup]]
+    * [[Custom sensation triggers|Sensation-Presets-Setup]]
     * [[Additional / Custom Interactions|Setting-up-additional-avatar-contacts]]
 * [[Effects|Effects]]
     * [[Colliders|Effects#colliders]]
