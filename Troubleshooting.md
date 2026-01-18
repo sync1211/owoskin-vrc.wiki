@@ -68,4 +68,10 @@ To debug this enable the Contacts Overlay through the VRChat settings and check 
 
 ![Radial Menu: Options -> Avatar -> Avatar Overlay -> Contacts](https://github.com/user-attachments/assets/7cc0eced-3f56-4aff-ba47-533e508b6442)
 
+## I can't import the Unitypackage files
 
+Verify that the downloaded files end with `.unitypackage` and not `.zip` or any other file extension.
+
+If everything else fails; Manually import the files from the [`Unity`](https://github.com/sync1211/owoskin-vrc/tree/master/Unity) folder in this repository.
+<br>
+To do so; download the source code of this repository and copy the relevant subfolders into your Unity project.
