@@ -18,7 +18,7 @@ However, the UI version can be run using Wine.
 
 
 * Install Wine and Wine-Mono via your preferred method. 
-* Install the Windows version of [.NET 8.0 Runtime](https://dotnet.microsoft.com/en-us/download/dotnet/8.0) via Wine (Launching OWOVRC will prompt you to download it)
+* Install the Windows version of [.NET 10.0 Runtime](https://dotnet.microsoft.com/en-us/download/dotnet/10.0) via Wine (Launching OWOVRC will prompt you to download it)
 ![grafik](https://github.com/user-attachments/assets/125f0a58-7a22-435c-80f7-df4d8d5bc6fa)
 * Run OWOVRC via Wine
 
