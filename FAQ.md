@@ -36,10 +36,10 @@ By default, the My OWO App only supports one connection at a time.
 
 ## Does this program support Linux?
 
-Unfortunately, OWOVRC is only available as a Windows-Native executable.<br/>
+The [[CLI Version of OWOVRC|UI-vs-CLI-Version#cli-version]] is available with native Linux support.<br/>
+Unfortunately, a Linux-compatible version of the UI has not been implemented yet.<br/>
 
-However, OWOVRC has been tested to work on Wine 9.18 or later. (YMMV)<br/>
-
+As a workaround; The Windows-Native UI for OWOVRC has been tested to work on Wine 9.18 or later.<br/>
 See [[Running on Linux|Running-on-Linux]] for more details.
 
 ## Is it possible to package sensation presets for sharing?
