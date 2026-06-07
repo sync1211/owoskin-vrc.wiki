@@ -3,7 +3,7 @@
 
 >[!Note]
 >Currently, only [[OWOVRC.CLI|UI-vs-CLI-Version#cli-version]] has native support for Linux.<br/>
-However, the UI version can be run using Wine.
+In most cases, the UI version can be run under Linux via Wine.
 
 ## Known issues
 * Audio effects may not work on all distros.
