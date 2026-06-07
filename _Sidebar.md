@@ -1,5 +1,6 @@
 ## Introduction
 * [[Quickstart|Home]]
+* [[Guide for Linux users|Running on Linux]]
 * [[Version differences|UI-vs-CLI-Version]]
 
 
@@ -20,7 +21,6 @@
 
 ## Troubleshooting
 * [[Troubleshooting|Troubleshooting]]
-* [[Linux guide|Running on Linux]]
 
 ## FAQ
 * [[FAQ|FAQ]]
