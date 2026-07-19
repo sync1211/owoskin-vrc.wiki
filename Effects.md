@@ -196,7 +196,7 @@ For example:
 Each sensation is scaled using the minimum and maximum decibel thresholds.
 A lower Max DB threshold results in a faster increase in intensity.
 
-To find the correct decibel values for your use case, you can use the build-in audio monitor.
+To find the correct decibel values for your use case, you can use the built-in audio monitor.
 
 ![grafik](https://github.com/user-attachments/assets/cd961b34-812b-4516-8173-2b2cf97a4ccd)
 
