@@ -17,5 +17,10 @@ It is assumed that you have already installed the [My OWO App](https://owogame.c
 
 ### Quickstart Video
 
-https://github.com/user-attachments/assets/3ebda5ec-346a-46e9-a57a-234987e157e4
+
+https://github.com/user-attachments/assets/6eacef89-e503-4196-ad41-7c70f7a93444
+
+
+
+
 
