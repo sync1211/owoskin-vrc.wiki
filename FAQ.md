@@ -5,7 +5,7 @@ A firewall exception for OWOVRC is only needed when running OWOVRC on a separate
 
 ## What are the `.pdb` files included in the download?
 
-PDB files contain additional data about a program to make debugging easier.<br/>
+PDB files contain additional data about a program to make debugging easier for developers (and curious people).<br/>
 
 These files are not used by the program and can be deleted.
 
