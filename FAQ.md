@@ -15,14 +15,14 @@ These files are used to store the programs settings and preferences.<br/>
 
 While it is possible to modify them by hand, it is recommended to use the user-interface for configuration instead.<br/>
 
-## Why does OWOVRC display a warning when running as administrator?<br/>
+## Why does OWOVRC display a warning when running as administrator?
 
 It is not advised to run applications as administrator unless absolutely required.<br/>
 OWOVRC does not access any administrator-only resources and, as such, does not need to be ran as administrator.
 
 While OWOVRC does nothing that would be considered unsafe, it is better to be safe than sorry when dealing with data produced by user-generated content -henceforth the warning.
 
-## Why can't I choose an OSC a port below 1024?
+## Why can't I choose an OSC port below 1024?
 
 Only applications running as administrator can receive data on ports below 1024.<br/>
 

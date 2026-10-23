@@ -32,7 +32,7 @@ Delete all log files (prefixed with `output_log_`) in `%userprofile%\AppData\Loc
 
 Check if the latest log file is being updated by the game. Log entries sent by OWI will contain the string "VRC_OWO_WorldIntegration".</br>
 
-If these steps do not work; Set the Log Level in OWOVRC to "Debug" and look a message that says "Found VRChat log at <path>" when starting the connection to OWO. Make sure that `<path>` refers to your VRChat config file.
+If these steps do not work; Set the Log Level in OWOVRC to "Debug" and look for a message that says "Found VRChat log at <path>" when starting the connection to OWO. Make sure that `<path>` refers to your VRChat config file.
 
 ## The WorldIntegrator effect stops working after restarting VRChat
 
