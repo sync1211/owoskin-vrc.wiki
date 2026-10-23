@@ -13,7 +13,7 @@ A higher priority value will result in the sensation being favored and conflicti
 The Colliders effect uses colliders on avatars to trigger sensations.
 This effect is based on [Shadoki's Avatar Integration](https://github.com/shadorki/vrc-owo-suit) and is compatible with all avatars using this system. 
 
-Refer to the [[VRChat Avatar Setup Tutorial|VRChat-Avatar-Setup#setting-up-owosuit-colliders]] for instructions on how to set up the required colliders for your avatar.
+Refer to the [[VRChat Avatar Setup Tutorial|Avatar-Colliders-Setup#setting-up-owosuit-colliders]] for instructions on how to set up the required colliders for your avatar.
 
 ![Example avatar with colliders visible](https://github.com/user-attachments/assets/2e84dddb-d2d4-4d34-b84a-206a6ae342d0)
 
@@ -145,7 +145,7 @@ The configured intensity of each sensation is based on the Intensity setting for
 
 The Presets effect enables avatar creators to trigger custom sensations via OSC.
 
-Please refer to the [[VRChat Avatar Setup Tutorial|VRChat-Avatar-Setup#setting-up-avatar-parameters-for-presets]] for instructions on setting up and triggering custom sensations.
+Please refer to the [[VRChat Avatar Setup Tutorial|Sensation-Presets-Setup#setting-up-avatar-parameters-for-presets]] for instructions on setting up and triggering custom sensations.
 
 ![Screenshot of the presets configuration window](https://github.com/user-attachments/assets/8884ae4a-9617-47b8-bbb4-f52661ad7d09)
 
@@ -156,7 +156,7 @@ Presets can be imported from files created by the [OWO Sensations Creator](https
 
 #### Name
 The name used to trigger the preset. <br>
-See [[Triggering presets|VRChat-Avatar-Setup#triggering-presets]] for more information.
+See [[Triggering presets|Sensation-Presets-Setup#triggering-presets]] for more information.
 
 #### Priority
 
