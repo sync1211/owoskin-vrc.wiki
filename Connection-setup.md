@@ -41,7 +41,7 @@ OWOVRC uses the [OSC Protocol](https://docs.vrchat.com/docs/osc-overview) to rec
 If VRChat is not running on the same computer as OWOVRC, VRChat needs to be launched with the [`--osc=<IP>:<port>` VRChat launch option](https://docs.vrchat.com/docs/launch-options#launch-option-list).<br>
 In this case `<IP>` is the IP-Address of the computer running OWOVRC and `<port>` is the port specified in the "OSC Port" field (default: 9001).
 <br>
-Each port may only be used by a single program at a time.<br>
+Each port may only be used by a single program at a time. If another program is already running on the same port, OWOVRC will not be able to start.<br>
 When using multiple OSC programs, via [VRCOSC](https://github.com/VolcanicArts/VRCOSC) or [VRCRouter](https://github.com/valuef/VRCRouter) for example, the port number needs to be changed to a port number that is not currently in use.<br>
 (This is **not** necessary when the "Auto" setting is enabled as the connection between OWOVRC and VRChat will be handled automatically via the [OSCQuery](https://docs.vrchat.com/docs/oscquery) protocol)
 
