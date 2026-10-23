@@ -7,7 +7,7 @@
 The connection settings are located at the top of the main dialog.
 ![Main window](https://github.com/user-attachments/assets/67347844-0fa3-40b0-84eb-f953a58826ee)
 
-These settings set the IP-Address of the MyOWO app (OWO IP) as well as the port used to receive data from VRChat (OSC Port).<br>
+These settings are used to configure the IP-Address of the MyOWO app (OWO IP) as well as the port used to receive data from VRChat (OSC Port).<br>
 By default, the IP-Address is set to `127.0.0.1`, which always refers to the local computer.
 
 ## Connecting to OWO
