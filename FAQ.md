@@ -19,7 +19,7 @@ While it is possible to modify them by hand, it is recommended to use the user-i
 
 OWOVRC does not require administrator permissions to function.<br/>
 
-While OWOVRC does nothing that would be considered unsafe, it is better to be safe than sorry when dealing with data produced by user-generated content -henceforth it should not be run as administrator.
+While OWOVRC does nothing that would be considered unsafe, it is better to be safe than sorry when dealing with data produced by user-generated content -henceforth it should not be ran as administrator.
 
 ## Why can't I choose an OSC port below 1024?
 
