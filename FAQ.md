@@ -17,8 +17,7 @@ While it is possible to modify them by hand, it is recommended to use the user-i
 
 ## Why does OWOVRC display a warning when running as administrator?
 
-It is not advised to run applications as administrator unless absolutely required.<br/>
-OWOVRC does not access any administrator-only resources and, as such, does not need to be ran as administrator.
+OWOVRC does not require administrator permissions to function.<br/>
 
 While OWOVRC does nothing that would be considered unsafe, it is better to be safe than sorry when dealing with data produced by user-generated content -henceforth the warning.
 
