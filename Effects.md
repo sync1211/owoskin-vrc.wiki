@@ -42,6 +42,8 @@ This intensity is used for the continuous sensation when idle.
 How much the speed of a collision should impact the intensity of the generated sensation.
 
 #### Decay
+The decay option gradually reduces the intensity of a collision instead of instantly changing to 0 (or the base intensity when a collider is still active).
+
 ##### Decay time
 How many milliseconds it takes for the collision sensation to return to the rest/idle intensity.<br>
 The rest intensity is either the value set in "Min intensity" or 0 if "Continuous sensation when idle" is disabled.<br>
