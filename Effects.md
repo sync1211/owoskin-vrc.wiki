@@ -66,11 +66,15 @@ This effect works with any avatar without additional setup.
 (This is done by reading the `VelocityX`, `VelocityY`, `VelocityZ` and `VelocityMagnitude` properties present on all avatars by default)
 
 >[!Important]
->This effect does not work with most vehicles implementations as they have their own internal speed property. 
+>This effect does not work with most vehicles implementations as they have their own internal speed property.
 
 This effect includes a player velocity monitor, which displays the player's current speed and movement direction.
 
 ![Player velocity monitor](https://github.com/user-attachments/assets/c3b4d845-d29f-420d-9df6-63ee3ee70ba2)
+
+The monitor window can also be used to preview the resulting sensation without logging into VRChat.
+
+//TODO: Velocity preview mode
 
 
 ### Settings
