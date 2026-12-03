@@ -70,11 +70,11 @@ This effect works with any avatar without additional setup.
 
 This effect includes a player velocity monitor, which displays the player's current speed and movement direction.
 
-![Player velocity monitor](https://github.com/user-attachments/assets/c3b4d845-d29f-420d-9df6-63ee3ee70ba2)
+![Player velocity monitor](https://github.com/user-attachments/assets/72bfeafa-a8cb-47d4-8c31-61de51d233a2)
 
 The monitor window can also be used to preview the resulting sensation without logging into VRChat.
 
-//TODO: Velocity preview mode
+![Player velocity preview](https://github.com/user-attachments/assets/98e7e6c5-4726-45ab-84b6-15743e9d06cb)
 
 
 ### Settings
