@@ -74,8 +74,7 @@ This effect includes a player velocity monitor, which displays the player's curr
 
 The monitor window can also be used to preview the resulting sensation without logging into VRChat.
 
-![Player velocity preview](https://github.com/user-attachments/assets/98e7e6c5-4726-45ab-84b6-15743e9d06cb)
-
+![Player velocity preview](https://github.com/user-attachments/assets/b70a8c2d-7746-4ecb-8958-1f1fbe931c28)
 
 ### Settings
 #### Min. velocity
