@@ -2,7 +2,7 @@
 >Currently, only [[OWOVRC.CLI|UI-vs-CLI-Version#cli-version]] has native support for Linux.<br/>
 In most cases, the UI version can be run under Linux via Wine.
 
-## Native executable
+## CLI Version (native)
 OWOVRC provides a native Linux executable for the commandline (CLI) version, downloadable via the [GitHub Releases Page](https://github.com/sync1211/owoskin-vrc/releases). <br/>
 
 Additionally, AUR packages are available for users of ArchLinux and its derivatives: [owovrc-cli](https://aur.archlinux.org/packages/owovrc-cli) and [owovrc-cli-bin](https://aur.archlinux.org/packages/owovrc-cli-bin)
